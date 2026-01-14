@@ -1,0 +1,10 @@
+{
+  "CN": "mqtt-server",
+  "hosts": [
+    "192.168.0.48"
+  ],
+  "key": {
+    "algo": "rsa",
+    "size": 2048
+  }
+}

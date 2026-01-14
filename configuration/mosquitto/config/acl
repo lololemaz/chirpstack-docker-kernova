@@ -1,0 +1,4 @@
+# Autoriser l'utilisateur extrait du certificat
+user gateway-kg0
+topic readwrite gateway/#
+topic readwrite v3/#
